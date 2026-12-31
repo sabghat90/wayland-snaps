@@ -3,6 +3,7 @@ builds/
 
 # Individual app repositories (tracked in their own GitHub repos)
 ai-desk-wayland/
+github-wayland/
 google-workspace-wayland/
 office-wayland/
 teams-wayland/
