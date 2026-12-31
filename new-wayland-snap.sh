@@ -108,6 +108,9 @@ parts:
         chmod +x "\$CRAFT_PART_INSTALL/node_modules/electron/dist/electron"
         rm -f /tmp/electron.zip
       fi
+      # Trim unused Electron locales and docs to reduce Snap Store download size
+      find "\$CRAFT_PART_INSTALL/node_modules/electron/dist/locales" -type f ! -name 'en-US.pak' -delete 2>/dev/null || true
+      rm -f "\$CRAFT_PART_INSTALL/node_modules/electron/dist/LICENSES.chromium.html"
     stage-packages: [libasound2t64, libatk1.0-0t64, libatk-bridge2.0-0t64, libcups2t64, libdrm2, libgbm1, libgtk-3-0t64, libnotify4, libnspr4, libnss3, libpango-1.0-0, libsecret-1-0, libx11-xcb1, libxcomposite1, libxdamage1, libxfixes3, libxkbcommon0, libxrandr2, libxss1, libxtst6]
     organize:
       snap/gui/${SNAP_NAME}.desktop: usr/share/applications/${SNAP_NAME}.desktop
