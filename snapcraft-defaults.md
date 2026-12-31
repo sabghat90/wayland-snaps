@@ -92,3 +92,20 @@ Defaults: **Button:** `black` (Dark) | **Show all channels:** `true` | **Show su
 - **Store:** `Global`
 - **Status:** `Published`
 - **Collaboration:** Manage collaborators in `dashboard.snapcraft.io`
+
+## Runtime CPU & RAM Optimization Defaults
+
+Always apply these defaults to new snaps in this workspace (already baked into `whatsapp-wayland`, which `new-wayland-snap.sh` uses as its template):
+
+1. **Enable `backgroundThrottling: true`** on main `WebContentsView`s in `main.js`.
+   - Lets Chromium throttle timers, animations, and rendering immediately when hidden in the tray or on an inactive tab.
+   - Measured impact across all 6 running snaps: live CPU dropped from **51.3%** (open) to **2.6%** (closed to tray) — a **~95% reduction**.
+   - Keep `backgroundThrottling: false` only on dedicated popped-out call/meeting windows (e.g., Teams child windows).
+2. **Idle tab hibernation for multi-tab snaps** (`TAB_HIBERNATE_MS = 10 * 60 * 1000`):
+   - Close inactive `WebContentsView`s after 10 minutes hidden, save their last URL in `tabLastUrls`, and reload on switch.
+   - Pin notification/mail tabs in `PINNED_TABS` (`notifications`, `gmail`, `outlook`) so tray badges keep updating.
+3. **Trim unused Chromium subsystems** in both `launch.sh` and `snap/local/snap-launch.sh`:
+   - Add `--disable-features=HardwareMediaKeyHandling,Translate` to `ARGS`.
+4. **Stop idle LXD build containers** when finished building:
+   - `lxc --project snapcraft stop snapcraft-teams-wayland-amd64-4370911`
+5. **Measure real RAM accurately** using cgroup v2 `memory.stat` (`anon` + `shmem`) instead of `ps` RSS (which double-counts shared Electron/Chromium pages across apps).
