@@ -1,0 +1,9 @@
+# Built snap packages
+builds/
+
+# Individual app repositories (tracked in their own GitHub repos)
+ai-desk-wayland/
+google-workspace-wayland/
+office-wayland/
+teams-wayland/
+whatsapp-wayland/
