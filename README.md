@@ -1,6 +1,6 @@
 # My Wayland Snaps Hub
 
-Central folder linking all six Wayland-native Electron Snap apps, their built `.snap` files (`builds/`), and reusable build instructions.
+Central folder linking all seven Wayland-native Electron Snap apps, their built `.snap` files (`builds/`), and reusable build instructions.
 
 ## Apps
 
@@ -9,6 +9,7 @@ Central folder linking all six Wayland-native Electron Snap apps, their built `.
 | [ai-desk-wayland](file:///home/sabghat/wayland-snaps/ai-desk-wayland) | `ai-desk-wayland` | [sabghat90/ai-desk-wayland-linux](https://github.com/sabghat90/ai-desk-wayland-linux) | [![ai-desk-wayland](https://snapcraft.io/ai-desk-wayland/badge.svg)](https://snapcraft.io/ai-desk-wayland) |
 | [github-wayland](file:///home/sabghat/wayland-snaps/github-wayland) | `github-wayland` | [sabghat90/github-wayland-linux](https://github.com/sabghat90/github-wayland-linux) | [![github-wayland](https://snapcraft.io/github-wayland/badge.svg)](https://snapcraft.io/github-wayland) |
 | [google-workspace-wayland](file:///home/sabghat/wayland-snaps/google-workspace-wayland) | `google-workspace-wayland` | [sabghat90/google-workspace-wayland-linux](https://github.com/sabghat90/google-workspace-wayland-linux) | [![google-workspace-wayland](https://snapcraft.io/google-workspace-wayland/badge.svg)](https://snapcraft.io/google-workspace-wayland) |
+| [notion-wayland](file:///home/sabghat/wayland-snaps/notion-wayland) | `notion-wayland` | [sabghat90/notion-wayland-linux](https://github.com/sabghat90/notion-wayland-linux) | [![notion-wayland](https://snapcraft.io/notion-wayland/badge.svg)](https://snapcraft.io/notion-wayland) |
 | [office-wayland](file:///home/sabghat/wayland-snaps/office-wayland) | `office-wayland` | [sabghat90/office-wayland-linux](https://github.com/sabghat90/office-wayland-linux) | [![office-wayland](https://snapcraft.io/office-wayland/badge.svg)](https://snapcraft.io/office-wayland) |
 | [teams-wayland](file:///home/sabghat/wayland-snaps/teams-wayland) | `teams-wayland` | [sabghat90/teams-wayland-linux](https://github.com/sabghat90/teams-wayland-linux) | [![teams-wayland](https://snapcraft.io/teams-wayland/badge.svg)](https://snapcraft.io/teams-wayland) |
 | [whatsapp-wayland](file:///home/sabghat/wayland-snaps/whatsapp-wayland) | `whatsapp-wayland` | [sabghat90/whatsapp-wayland-linux](https://github.com/sabghat90/whatsapp-wayland-linux) | [![whatsapp-wayland](https://snapcraft.io/whatsapp-wayland/badge.svg)](https://snapcraft.io/whatsapp-wayland) |
